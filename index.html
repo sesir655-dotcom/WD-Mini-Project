@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventSphere | College Events</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-icon">✦</span><span>Event<span>Sphere</span><small>PLAN · ORGANIZE · CELEBRATE</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#events">Events</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-button" href="#contact">Register Now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO YOUR CAMPUS CELEBRATION HUB</p>
+        <h1>College Events.<br><span>Unforgettable Moments.</span></h1>
+        <p class="hero-copy">Discover exciting campus experiences, meet new people and show your talent. Your next great memory starts here.</p>
+        <div class="hero-actions"><a class="button primary" href="#events">Explore Events <b>→</b></a><a class="button outline" href="#contact">Get in Touch</a></div>
+        <div class="hero-stats"><div><strong>20+</strong><small>Events every year</small></div><div><strong>1,500+</strong><small>Happy students</small></div><div><strong>10+</strong><small>Student clubs</small></div></div>
+      </div>
+      <div class="hero-image"><img src="images/hero-concert.jpg" alt="Students enjoying a live college concert" /><div class="image-note">Make every campus moment count ✨</div></div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <div class="section-heading"><p class="eyebrow">WHAT'S HAPPENING</p><h2>Explore Our <span>Events</span></h2><p>Something exciting for every interest. Find your event and be part of the fun.</p></div>
+      <div class="event-grid">
+        <article class="event-card"><img src="images/cultural-fest.jpg" alt="College cultural festival performance"/><div class="card-body"><span class="tag pink">CULTURE</span><h3>Cultural Fest</h3><p>Music, dance, art and performances that bring our campus to life.</p><a href="#contact">Know more <b>→</b></a></div></article>
+        <article class="event-card"><img src="images/robotics.jpg" alt="Student robotics project at a technology event"/><div class="card-body"><span class="tag blue">TECHNOLOGY</span><h3>Tech & Innovation</h3><p>Showcase ideas, build projects and take on exciting challenges.</p><a href="#contact">Know more <b>→</b></a></div></article>
+        <article class="event-card"><img src="images/gaming.jpg" alt="Gaming setup at a college gaming event"/><div class="card-body"><span class="tag green">GAMING</span><h3>Gaming Arena</h3><p>Team up with friends and enjoy friendly campus competitions.</p><a href="#contact">Know more <b>→</b></a></div></article>
+        <article class="event-card"><img src="images/trophy.jpg" alt="Golden trophy for student achievements"/><div class="card-body"><span class="tag gold">ACHIEVEMENT</span><h3>Sports & Awards</h3><p>Celebrate teamwork, sportsmanship and outstanding talent.</p><a href="#contact">Know more <b>→</b></a></div></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-image"><img src="images/campus.jpg" alt="College campus building"/></div><div class="about-copy"><p class="eyebrow">A CAMPUS FULL OF POSSIBILITIES</p><h2>More than events.<br><span>It's a community.</span></h2><p>EventSphere makes it easy for students to discover activities, participate in competitions and create memories together. From cultural celebrations to technical workshops, there is always something happening.</p><a class="button primary" href="#contact">Join the Community →</a></div></section>
+
+    <section class="section gallery-section" id="gallery"><div class="section-heading"><p class="eyebrow">CAMPUS HIGHLIGHTS</p><h2>Moments to <span>Remember</span></h2></div><div class="gallery-grid"><img src="images/cultural-fest.jpg" alt="Cultural fest stage"/><img src="images/robotics.jpg" alt="Robotics showcase"/><img src="images/gaming.jpg" alt="Gaming competition"/><img src="images/hero-concert.jpg" alt="Live concert crowd"/></div></section>
+
+    <section class="contact-section" id="contact"><div><p class="eyebrow">BE PART OF THE ACTION</p><h2>Ready to make<br><span>some memories?</span></h2><p>Have a question or want to register for an event? Send our student team a message.</p></div><form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! Your message has been noted.');"><label for="name">Your name</label><input id="name" type="text" placeholder="Enter your name" required/><label for="email">Email address</label><input id="email" type="email" placeholder="Enter your email" required/><label for="event">Interested event</label><select id="event"><option>Cultural Fest</option><option>Tech & Innovation</option><option>Gaming Arena</option><option>Sports & Awards</option></select><button class="button primary" type="submit">Send Message →</button></form></section>
+  </main>
+  <footer id="footer"><a class="brand" href="#home"><span class="brand-icon">✦</span><span>Event<span>Sphere</span><small>PLAN · ORGANIZE · CELEBRATE</small></span></a><p>Made for campus memories. © 2026 EventSphere</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
